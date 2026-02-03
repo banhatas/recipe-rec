@@ -1,0 +1,97 @@
+[
+  {
+    "title": "Chicken Parmesan Pasta",
+    "link": "https://www.thechunkychef.com/one-pot-chicken-parmesan-pasta/",
+    "ingredients": ["chicken breasts", "italian seasoning", "garlic powder", "yellow onion", "garlic", "short-cut pasta", "marinara sauce", "mozzarella cheese", "parmesan cheese"]
+  },
+  {
+    "title": "Chicken Enchiladas",
+    "link": "https://www.tasteofhome.com/recipes/simple-chicken-enchiladas/",
+    "ingredients": ["enchilada sauce", "cream cheese", "salsa", "chicken breasts", "green chiles", "tortillas", "mexican cheese"]
+  },
+  {
+    "title": "Creamy Tomato Basil Pasta",
+    "link": "https://www.melskitchencafe.com/one-pot-creamy-tomato-basil-pasta/",
+    "ingredients": ["milk", "spaghetti", "cherry tomatoes", "garlic", "oregano", "basil", "parmesan cheese"]
+  },
+  {
+    "title": "Oven Baked Chicken Legs",
+    "link": "https://recipeteacher.com/best-damn-oven-baked-chicken-legs/",
+    "ingredients": ["chicken drumsticks", "paprika", "onion powder", "garlic powder", "rosemary", "parsley", "ground mustard"]
+  },
+  {
+    "title": "Tortellini Soup",
+    "link": "https://www.tasteofhome.com/recipes/rustic-italian-tortellini-soup/",
+    "ingredients": ["sausage", "yellow onion", "garlic", "chicken bouillon", "tomatoes", "tortellini", "spinach", "basil"]
+  },
+  {
+    "title": "One Pot Creamy Pesto Chicken Pasta",
+    "link": "https://www.budgetbytes.com/one-pot-creamy-pesto-chicken-pasta/",
+    "ingredients": ["chicken breasts", "butter", "garlic", "short-cut pasta", "milk", "cream cheese", "parmesan cheese", "spinach", "sun dried tomatoes", "pesto"]
+  },
+  {
+    "title": "Zupas Chicken Pesto Sandwiches",
+    "link": "https://bakingwithblondie.blogspot.com/2012/07/zupas-chicken-pesto-sandwiches-copycat.html",
+    "ingredients": ["ciabatta", "tomatoes", "muenster cheese", "chicken breasts", "roasted red pepper", "pesto", "mayonnaise"]
+  },
+  {
+    "title": "Creamy Tuscan Chicken Pasta",
+    "link": "https://healthyfitnessmeals.com/tuscan-chicken-pasta/",
+    "ingredients": ["short-cut pasta", "chicken breasts", "garlic", "italian seasoning", "sun dried tomatoes", "milk", "flour", "spinach", "parmesan cheese"]
+  },
+  {
+    "title": "Thai Chicken Coconut Curry",
+    "link": "https://www.averiecooks.com/thai-chicken-coconut-curry/",
+    "ingredients": ["coconut oil", "yellow onion", "chicken breasts", "garlic", "ginger", "ground coriander", "coconut milk", "carrots", "thai red curry paste", "spinach", "lime juice", "brown sugar", "rice"]
+  },
+  {
+    "title": "Ground Beef and Potatoes",
+    "link": "https://www.wellplated.com/ground-beef-and-potatoes/",
+    "ingredients": ["canola oil", "potatoes", "ground beef", "yellow onion", "red bell pepper", "worcestershire sauce", "dijon mustard", "smoked paprika", "garlic powder", "oregano", "hot sauce", "green onions"]
+  },
+  {
+    "title": "Sausage, Cabbage, and Apple Skillet", 
+    "link": "https://www.momskitchenhandbook.com/dinner-in-15-minutes-cabbage-apple-and-sausage/",
+    "ingredients": ["sausage", "yellow onion", "cabbage", "apples", "apple cider vinegar"]
+  },
+  {
+    "title": "Katsudon Japanese Pork Cutlet and Egg Rice Bowl",
+    "link": "https://thewoksoflife.com/katsudon/",
+    "ingredients": ["pork chops", "flour", "eggs", "panko", "chicken bouillon", "sugar", "soy sauce", "mirin", "yellow onion", "rice"]
+  },
+  {
+    "title": "Pineapple Chicken",
+    "link": "https://carlsbadcravings.com/brown-sugar-pineapple-chicken/",
+    "ingredients": ["chicken breasts", "cornstarch", "pineapple juice", "brown sugar", "lemon juice", "ketchup", "red wine vinegar", "soy sauce", "dijon mustard", "asian chili paste", "onion powder", "green onions"]
+  },
+  {
+    "title": "Creamy Chicken",
+    "link": "https://biteswithbri.com/creamy-chicken-and-mashed-potatoes/",
+    "ingredients": ["chicken breasts", "smoked paprika", "garlic", "butter", "yellow onion", "garlic", "flour", "italian seasoning", "dry white wine", "heavy cream", "water", "dijon mustard", "parmesan cheese", "potatoes"]
+  },
+  {
+    "title": "Bratwurst with Pretzel Buns",
+    "link": "https://dirndlkitchen.com/pretzel-buns-hot-dogs-bratwurst/",
+    "ingredients": ["sausage", "flour", "sugar", "butter", "yeast", "water", "baking soda", "dijon mustard"]
+  },
+  {
+    "title": "Greek Quinoa Salad",
+    "link": "https://www.hauteandhealthyliving.com/greek-quinoa-salad/",
+    "ingredients": ["quinoa", "water", "cherry tomatoes", "cucumber", "red onion", "feta cheese", "olive oil", "red wine vinegar", "lemon juice", "garlic"]
+  },
+  {
+    "title": "Chipotle Chicken Taco/Fajitas",
+    "link": "https://www.budgetbytes.com/chipotle-chicken-tacos/",
+    "ingredients": ["chicken breasts", "garlic", "yellow onion", "red bell pepper", "green bell pepper", "orange bell pepper", "bay leaf", "chipotle peppers", "tortillas", "pineapple", "red onion", "jalapeno", "lime juice"]
+  },
+  {
+    "title": "Tomato Bruschetta with Balsamic Glaze",
+    "link": "https://www.aheadofthyme.com/2016/09/easy-tomato-bruschetta-with-balsamic-glaze/",
+    "ingredients": ["tomatoes", "red onion", "garlic", "basil", "olive oil", "balsamic vinegar", "bread", "garlic powder"]
+  },
+  {
+    "title": "Spaghetti and Breadsticks",
+    "link": "https://www.melskitchencafe.com/divine-breadsticks-2/",
+    "ingredients": ["water", "yeast", "sugar", "flour", "spaghetti", "marinara sauce"]
+  }
+]
